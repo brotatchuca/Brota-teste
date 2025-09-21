@@ -1,0 +1,274 @@
+/* Fonte Poppins */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Impede a tela de "mover" quando abre o teclado */
+html, body {
+  height: auto;
+  -webkit-text-size-adjust: 100%;
+  overflow-anchor: none;
+  overflow-y: auto;
+}
+
+/* Bloquear imagens */
+img {
+    -webkit-user-drag: none;
+    user-drag: none;
+}
+
+/* Bloquear seleção e clique direito */
+body, html {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Logo pequena no canto superior esquerdo com sombra */
+.logo-minha-conta {
+    position: absolute;
+    top: 2px;
+    left: 5px;
+    height: 85px; /* pequena */
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5)); /* sombra preta discreta */
+    z-index: 1000;
+}
+
+/* Frase centralizada "Acessar minha conta" em uma linha */
+.acessar-conta {
+    overflow-x: hidden;
+    position: absolute;
+    top: 19%;           
+    left: 50%;          
+    transform: translate(-50%, -50%);
+    font-size: 24px;    
+    font-weight: 700;   
+    color: #666666;     
+    text-align: center;
+    white-space: nowrap; 
+}
+
+.frase-secundaria {
+    overflow-x: hidden;
+    position: absolute;
+    top: 24%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 13px;
+    font-weight: 400;
+    color: #555555;
+    text-align: center;
+    white-space: nowrap; 
+}
+
+.frase-secundaria2 {
+    overflow-x: hidden;
+    position: absolute;
+    top: 27%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 13px;
+    font-weight: 400;
+    color: #555555;
+    text-align: center;
+    white-space: nowrap; 
+}
+
+.email-label {
+    overflow-x: hidden;
+    position: absolute;
+    top: 32%;
+    left: 6%;
+    font-size: 13px;   
+    font-weight: 600;  
+    color: #000000;
+    text-align: left;
+}
+
+.email-input {
+    overflow-x: hidden;
+    position: absolute;
+    top: 35%;                  
+    left: 6%;                  
+    width: 360px;
+    padding: 16px 16px 16px 20px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    color: #000000;             
+    background-color: #ffffff;  
+    border: 1px solid #cccccc;  
+    border-radius: 6px;         
+    outline: none;
+    box-sizing: border-box;
+    transition: border 0.2s;    
+}
+
+/* Placeholder clarinho */
+.email-input::placeholder {
+    color: #BCBCBC;
+    opacity: 1;
+}
+
+/* Contorno ao focar */
+.email-input:focus {
+    border: 1px solid #000000;
+}
+
+.entrar-btn {
+    overflow-x: hidden;
+    position: absolute;
+    top: 45%; /* logo abaixo do input */
+    left: 6%;
+    width: 360px;
+    padding: 15px 15px 15px 20px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    background-color: #3FC583; /* verde escuro */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background 0.1s; /* animação rápida */
+}
+
+/* Hover: clareia um pouco */
+.entrar-btn:hover {
+    background-color: #5DCEA4;
+}
+
+/* Active (quando clica): clareia mais um pouco */
+.entrar-btn:active {
+    background-color: #63D0B2;
+}
+
+.aviso-dados {
+    overflow-x: hidden;
+    position: absolute;
+    top: 55%; /* logo abaixo do botão, ajuste se precisar */
+    left: 6%;
+    transform: translateY(-10%);
+    font-size: 13px; /* mesmo tamanho das frases secundárias */
+    font-weight: 400;
+    color: #A9A8B1;
+    text-align: center;
+    line-height: 1.6em; /* espaçamento entre linhas */
+}
+
+/* Quadrado abaixo da frase secundária */
+.quadrado-info {
+    position: absolute;
+    top: 68%; /* ajuste a posição vertical se quiser um pouco mais abaixo */
+    left: 50%;  /* centraliza horizontalmente */
+    transform: translateX(-50%); /* corrige para ficar centralizado */
+    width: 380px; /* largura do quadrado */
+    height: 72px; /* altura do quadrado */
+    background-color: #EEEEEE; /* cinza clarinho */
+    border: 1px solid #505050; /* contorno fino preto */
+    border-radius: 5px; /* cantos arredondados */
+    box-sizing: border-box;
+    transition: background 0.2s; /* animação suave */
+}
+
+/* Frase dentro do quadrado */
+.quadrado-frase {
+    font-weight: 700; /* mais grossa */
+    color: #666666;   /* preto não tão preto */
+    font-size: 12px;
+    text-align: left;
+    margin-left: 21px;
+    margin-top: 20px;
+}
+
+/* Frase dentro do quadrado 2 */
+.quadrado-frase2 {
+    font-weight: 400;
+    color: #666666;
+    font-size: 11px;
+    text-align: left;
+    margin-left: 21px;
+    margin-top: 0px;
+}
+
+/* Hover: cinza fraco */
+.quadrado-info:hover {
+    background-color: #DDDDDD;
+    cursor: pointer;
+}
+
+/* Click: cinza um pouco mais escuro */
+.quadrado-info:active {
+    background-color: #F0F0F0;
+}
+
+/* Fundo abaixo das frases finais */
+.fundo-extra {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 130px;
+    background-color: #F7F7F8;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Linha fininha personalizada */
+.fundo-extra::before {
+    content: "";
+    display: block;
+    width: 90%;              /* controla o tamanho da linha (ex: 80%) */
+    height: 1px;
+    background-color: #ECECEC;
+    margin: 0 auto;          /* centraliza a linha */
+}
+
+/* Frase dentro do fundo extra */
+.fundo-frase {
+    margin-left: 27px;      /* espaço da esquerda */
+    margin-top: 30px;       /* distância do topo do fundo */
+    font-size: 11px;        /* pequena */
+    font-weight: 500;       /* fina, não grossa */
+    color: #777777;         /* cinza suave, não preto forte */
+}
+
+/* Bloco do cadeado + textos */
+.seguranca {
+    display: flex;
+    align-items: flex-start;  /* ícone e textos alinhados em cima */
+    margin-left: 20px;        /* afastado da esquerda */
+    margin-top: 10px;         /* espaço abaixo da frase */
+    gap: 8px;                 /* espaço entre ícone e textos */
+}
+
+/* Ícone pequeno */
+.seguranca i {
+    font-size: 13px;
+    color: #555555;/* mesma vibe cinza suave */
+    margin-top: 25px;/* ajusta posição */
+    margin-left: 6px;
+}
+
+/* Texto "AMBIENTE" mais grosso */
+.ambiente {
+    font-size: 11px;
+    font-weight: 700;/* um pouco grossa */
+    color: #555555;
+    margin-top: 17px;
+}
+
+/* Texto "100% SEGURO" mais fino */
+.seguro {
+    font-size: 11px;
+    font-weight: 400;/* mais fininha */
+    color: #555555;
+    margin-top: -4px;/* espaço pequeno abaixo */
+}
